@@ -1,0 +1,68 @@
+body {
+  scroll-behavior: smooth;
+  padding-bottom: 70px; /* prevents content hiding behind sticky footer */
+}
+
+/* Hero section */
+.hero {
+  background: linear-gradient(to right, #0d6efd, #6610f2);
+  color: white;
+  padding: 120px 0;
+}
+
+/* Section spacing */
+.section {
+  padding: 60px 0;
+}
+
+/* Card hover effect */
+.card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+/* ===== HEADER (Navbar) ===== */
+.custom-navbar {
+  background-color: #b65327;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Navbar text */
+.navbar-brand {
+  color: #fff !important;
+  font-weight: bold;
+}
+
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #000 !important;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background-color: #b65327;
+  padding: 15px 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Icons */
+.icon-link {
+  font-size: 22px;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.icon-link:hover {
+  color: #000;
+}
+
+.icon-link i {
+  font-size: 24px;
+}
